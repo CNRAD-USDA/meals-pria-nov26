@@ -1,0 +1,7 @@
+provision_id,provision,annual_cost_low_usd,annual_cost_central_usd,annual_cost_high_usd,fiscal_year,dollar_basis,inputs_fingerprint
+1,,0.0,0.0,0.0,2031,constant 2026-10,f5cd370d1c1c2e32
+5,Ban deep-fat frying and pre-fried foods,215026243.5300597,411201853.0439841,469151425.6753352,2031,constant 2026-10,f5cd370d1c1c2e32
+7,Prioritize protein foods,70841079.6819964,88524539.6967964,106207999.7115964,2031,constant 2026-10,f5cd370d1c1c2e32
+8,Juice,86383095.18120272,101500136.83791317,116617178.49462366,2031,constant 2026-10,f5cd370d1c1c2e32
+10,Allow vegetables to substitute for grains,-174088191.61112726,-127416787.89155369,-95489710.79630996,2031,constant 2026-10,f5cd370d1c1c2e32
+11,Require 100% whole-grain products,516528140.45111394,535130567.234824,669735790.242196,2031,constant 2026-10,f5cd370d1c1c2e32

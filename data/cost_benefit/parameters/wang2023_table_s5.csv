@@ -1,0 +1,35 @@
+exposure,outcome,unit,age_group,rr,lower,upper
+ssb_added_sugar,CHD,RR per g/d,25-34,1.010,1.006,1.014
+ssb_added_sugar,CHD,RR per g/d,35-44,1.010,1.006,1.013
+ssb_added_sugar,CHD,RR per g/d,45-54,1.008,1.005,1.011
+ssb_added_sugar,CHD,RR per g/d,55-64,1.007,1.004,1.009
+ssb_added_sugar,CHD,RR per g/d,65-74,1.006,1.004,1.008
+ssb_added_sugar,CHD,RR per g/d,75+,1.004,1.003,1.006
+ssb_added_sugar,ischemic_stroke,RR per g/d,25-34,1.006,1.000,1.012
+ssb_added_sugar,ischemic_stroke,RR per g/d,35-44,1.006,1.000,1.011
+ssb_added_sugar,ischemic_stroke,RR per g/d,45-54,1.005,1.000,1.009
+ssb_added_sugar,ischemic_stroke,RR per g/d,55-64,1.004,1.000,1.008
+ssb_added_sugar,ischemic_stroke,RR per g/d,65-74,1.003,1.000,1.006
+ssb_added_sugar,ischemic_stroke,RR per g/d,75+,1.003,1.000,1.005
+ssb_added_sugar,diabetes,RR per g/d,25-34,1.013,1.009,1.016
+ssb_added_sugar,diabetes,RR per g/d,35-44,1.012,1.009,1.016
+ssb_added_sugar,diabetes,RR per g/d,45-54,1.010,1.007,1.013
+ssb_added_sugar,diabetes,RR per g/d,55-64,1.008,1.006,1.011
+ssb_added_sugar,diabetes,RR per g/d,65-74,1.007,1.005,1.009
+ssb_added_sugar,diabetes,RR per g/d,75+,1.005,1.004,1.007
+sodium,stroke,RR per 1000 mg/d,25-34,1.09,1.03,1.15
+sodium,stroke,RR per 1000 mg/d,35-44,1.09,1.03,1.14
+sodium,stroke,RR per 1000 mg/d,45-54,1.07,1.03,1.12
+sodium,stroke,RR per 1000 mg/d,55-64,1.06,1.02,1.10
+sodium,stroke,RR per 1000 mg/d,65-74,1.05,1.02,1.08
+sodium,stroke,RR per 1000 mg/d,75+,1.04,1.01,1.06
+added_sugar,BMI_normal_weight,kg/m2 per g/d,all,0.005,0.0025,0.0075
+added_sugar,BMI_overweight,kg/m2 per g/d,all,0.0115,0.007,0.016
+BMI,esophageal_cancer,RR per 5 kg/m2,all,1.48,1.35,1.62
+BMI,stomach_cancer_cardia,RR per 5 kg/m2,all,1.23,1.08,1.40
+BMI,pancreatic_cancer,RR per 5 kg/m2,all,1.10,1.06,1.14
+BMI,breast_cancer,RR per 5 kg/m2,all,1.12,1.09,1.15
+BMI,uterine_cancer,RR per 5 kg/m2,all,1.54,1.47,1.61
+BMI,ovarian_cancer,RR per 5 kg/m2,all,1.06,1.01,1.11
+BMI,prostate_cancer_advanced,RR per 5 kg/m2,all,1.08,1.00,1.17
+BMI,kidney_cancer,RR per 5 kg/m2,all,1.30,1.25,1.35

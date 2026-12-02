@@ -1,0 +1,24 @@
+item,kitchen,share_needing,unit_cost,price_basis,price_index,source_table,rule_relevant,tier,provisions,life_class,energy_item,reason
+Sets of knives with cutting boards,school,0.416,530,2012-11,PPI_WPUFD4111,Table 5 (p. 18); A.9-A.12 (pp. 46-49),yes,direct,7;8;labor,smallwares,,More fresh preparation: breakfast meat/meat alternates and fruit in place of juice
+Hot holding cabinet,school,0.355,6079,2012-11,PPI_WPUFD4111,Table A.10-A.11 (pp. 47-48),yes,direct,5;7,durable,hot_holding,Holding oven-prepared entrees and hot breakfast items at serving temperature
+Sectionizers,school,0.312,290,2012-11,PPI_WPUFD4111,Table A.11 (p. 48),yes,direct,8,durable,,Slicing fresh fruit served in place of juice
+Large-capacity food processor,school,0.398,1941,2012-11,PPI_WPUFD4111,Table 5 (p. 18); A.9-A.12 (pp. 46-49),yes,possible,5;7,durable,,Scratch preparation of non-fried entrees and breakfast items
+Combi oven,school,0.262,23736,2012-11,PPI_WPUFD4111,Table A.11 (p. 48),yes,possible,5;7,durable,combi_oven,Roasting or steaming proteins instead of par-fried products (most kitchens already reheat par-fried items in ovens)
+Utility cart,school,0.431,490,2012-11,PPI_WPUFD4111,Table 5 (p. 18); A.9-A.12 (pp. 46-49),no,,,,,General transport; not tied to a provision
+Serving portion utensils,school,0.419,32,2012-11,PPI_WPUFD4111,Table 5 (p. 18); A.9-A.12 (pp. 46-49),no,,,,,Existing serving equipment
+Industrial scale,school,0.393,848,2012-11,PPI_WPUFD4111,Table 5 (p. 18); A.9-A.12 (pp. 46-49),no,,,,,Receiving equipment
+Walk-in refrigerator,school,0.391,29056,2012-11,PPI_WPUFD4111,Table 6 (p. 20); A.9-A.12 (pp. 46-49),no,,,,,Storage; the rule does not raise food volumes
+Walk-in freezer,school,0.364,31500,2012-11,PPI_WPUFD4111,Table 6 (p. 20); A.9-A.12 (pp. 46-49),no,,,,,Storage; the rule does not raise food volumes
+Salad or fruit/vegetable bar,school,0.350,10829,2012-11,PPI_WPUFD4111,Table A.9 (p. 46); A.11 (p. 48),no,,,,,Service model; not required
+Software program,school,0.335,750,2012-11,PPI_WPUFD4111,Table A.9-A.11 (pp. 46-48),no,,,,,Costed separately as administrative software updates
+Mobile milk cooler,school,0.298,3110,2012-11,PPI_WPUFD4111,Table A.10-A.11 (pp. 47-48),no,,,,,Milk service unchanged
+Computer,school,0.292,1007,2012-11,PPI_WPUFD4111,Table A.10 (p. 47),no,,,,,Administrative; not tied to a provision
+Reach-in refrigerator,school,0.287,6117,2012-11,PPI_WPUFD4111,Table A.9 (p. 46),no,,,,,Storage; the rule does not raise food volumes
+Conveyor/wrapper system,school,0.122,52417,2012-11,PPI_WPUFD4111,Table 6 (p. 20),no,,,,,Packaging; not tied to a provision
+Refrigerated truck,school,0.094,50875,2012-11,PPI_WPUFD4111,Table 6 (p. 20),no,,,,,Transport; not tied to a provision
+Nonrefrigerated truck,school,0.073,31276,2012-11,PPI_WPUFD4111,Table 6 (p. 20),no,,,,,Transport; not tied to a provision
+Hot holding mobile cart,central,0.341,6079,2012-11,PPI_WPUFD4111,Table 7 (p. 20),yes,direct,5;7,durable,hot_holding,Holding and moving hot entrees and breakfast items from central kitchens
+Sets of knives with cutting boards,central,0.319,530,2012-11,PPI_WPUFD4111,Table 7 (p. 20),yes,direct,7;8;labor,smallwares,,More fresh preparation in central kitchens
+Automatic can opener,central,0.297,3537,2012-11,PPI_WPUFD4111,Table 7 (p. 20),no,,,,,Not tied to a provision
+Walk-in freezer,central,0.297,31500,2012-11,PPI_WPUFD4111,Table 7 (p. 20),no,,,,,Storage; the rule does not raise food volumes
+Walk-in refrigerator,central,0.292,29056,2012-11,PPI_WPUFD4111,Table 7 (p. 20),no,,,,,Storage; the rule does not raise food volumes

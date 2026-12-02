@@ -1,0 +1,61 @@
+food_code,fndds_description,is_fried,fried_method,wweia_category,exclusion_reason,notes
+24107070,"Chicken, NS as to part, fried, coated, skin / coating eaten",TRUE,deep-fried,,,Verified FPED 2017-20
+24107071,"Chicken, NS as to part, fried, coated, skin / coating not eaten",TRUE,deep-fried,,,Verified FPED 2017-20
+24127200,"Chicken breast, fried, coated, skin / coating eaten, from raw",TRUE,deep-fried,,,Verified FPED 2017-20
+24127201,"Chicken breast, fried, coated, skin / coating not eaten, from raw",TRUE,deep-fried,,,Verified FPED 2017-20
+24127202,"Chicken breast, fried, coated, prepared skinless, coating eaten, from raw",TRUE,deep-fried,,,Verified FPED 2017-20
+24127210,"Chicken breast, fried, coated, skin / coating eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24127211,"Chicken breast, fried, coated, skin / coating not eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24127220,"Chicken breast, fried, coated, skin / coating eaten, from fast food / restaurant",TRUE,deep-fried,,,Verified FPED 2017-20
+24127221,"Chicken breast, fried, coated, skin / coating not eaten, from fast food / restaurant",TRUE,deep-fried,,,Verified FPED 2017-20
+24147300,"Chicken drumstick, fried, coated, skin / coating eaten, from raw",TRUE,deep-fried,,,Verified FPED 2017-20
+24147301,"Chicken drumstick, fried, coated, skin / coating not eaten, from raw",TRUE,deep-fried,,,Verified FPED 2017-20
+24147310,"Chicken drumstick, fried, coated, skin / coating eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24147311,"Chicken drumstick, fried, coated, skin / coating not eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24157310,"Chicken thigh, fried, coated, skin / coating eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24157311,"Chicken thigh, fried, coated, skin / coating not eaten, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24167210,"Chicken wing, fried, coated, from pre-cooked",TRUE,deep-fried,,,Verified FPED 2017-20
+24198671,"Chicken patty, breaded",TRUE,deep-fried,,,Common school item; breaded implies frying
+24198735,"Chicken nuggets, from school lunch",TRUE,deep-fried,,,Common school item; nuggets cooked in oil
+24198732,"Chicken nuggets, from restaurant",TRUE,deep-fried,,,Nuggets cooked in oil
+24198739,"Chicken tenders or strips, NFS",TRUE,deep-fried,,,Tenders typically fried/breaded
+24198745,"Chicken tenders or strips, breaded, from school lunch",TRUE,deep-fried,,,Common school item; breaded and fried
+24198746,"Chicken tenders or strips, breaded, from frozen",TRUE,deep-fried,,,Breaded and fried
+24198747,"Chicken tenders or strips, breaded, from other sources",TRUE,deep-fried,,,Breaded and fried
+27540146,"Chicken fillet sandwich, fried, from fast food",TRUE,deep-fried,,,Verified FPED 2017-20
+27540175,"Chicken fillet sandwich, fried, on white bun",TRUE,deep-fried,,,Verified FPED 2017-20
+27540210,"Chicken fillet sandwich, fried, from fast food",TRUE,deep-fried,,,Verified FPED 2017-20
+27550000,"Fish sandwich, fried, from fast food",TRUE,deep-fried,,,Verified FPED 2017-20
+27560300,"Corn dog, frankfurter or hot dog with cornbread coating",TRUE,deep-fried,,,Corn dogs are deep-fried
+26100140,"Fish, NS as to type, coated, fried, made with oil",TRUE,deep-fried,,,Verified FPED 2017-20
+26100270,"Fish stick, patty or nugget from restaurant, home, or other place",TRUE,deep-fried,,,Fish sticks/nuggets cooked in oil
+26319140,"Shrimp, coated, fried, made with oil",TRUE,deep-fried,,,Verified FPED 2017-20
+14660200,"Mozzarella sticks, breaded, baked, or fried",TRUE,deep-fried,,,Typically deep-fried in school/restaurant
+71401000,"Potato, french fries, NS as to fresh or frozen",TRUE,deep-fried,,,French fries
+71401010,"Potato, french fries, from fresh, fried",TRUE,deep-fried,,,French fries
+71401030,"Potato, french fries, fast food",TRUE,deep-fried,,,French fries
+71401031,"Potato, french fries, restaurant",TRUE,deep-fried,,,French fries
+71401032,"Potato, french fries, from frozen, fried",TRUE,deep-fried,,,French fries
+71401033,"Potato, french fries, school",TRUE,deep-fried,,,Common school item
+71401041,"Potato, french fries, with cheese, school",TRUE,deep-fried,,,School french fries with cheese
+71505020,"Potato tots, school",TRUE,deep-fried,,,Tater tots; cooked in oil
+71505030,"Potato tots, from fresh, fried or baked",TRUE,deep-fried,,,Potato tots
+71505050,"Potato tots, frozen, fried",TRUE,deep-fried,,,Potato tots
+71403020,"Potato, home fries, NFS",TRUE,pan-fried,,,Home fries are pan-fried
+73410500,"Sweet potato fries, school",TRUE,deep-fried,,,School sweet potato fries
+73410310,"Sweet potato fries, frozen, fried",TRUE,deep-fried,,,Sweet potato fries
+73410330,"Sweet potato fries, from fresh, fried",TRUE,deep-fried,,,Sweet potato fries
+73420200,"Sweet potato tots, school",TRUE,deep-fried,,,School sweet potato tots
+73420010,"Sweet potato tots, from frozen, fried",TRUE,deep-fried,,,Sweet potato tots
+31105005,"Egg, whole, fried, NS as to fat",TRUE,pan-fried,,,Fried egg
+31105010,"Egg, whole, fried no added fat",TRUE,pan-fried,,,Fried egg
+31105030,"Egg, whole, fried with oil",TRUE,pan-fried,,,Fried egg
+31105090,"Egg, whole, fried, from fast food / restaurant",TRUE,pan-fried,,,Fried egg
+27540139,"Chicken fillet sandwich, from school cafeteria",TRUE,deep-fried,,,Generic school code; school chicken fillet sandwiches are typically breaded/fried (FNDDS has separate fried/grilled codes for fast food but not school)
+27550200,"Fish sandwich, from school cafeteria",TRUE,deep-fried,,,Generic school code; school fish sandwiches are typically fried (analogous to 27550000 fried fish sandwich)
+41205010,"Refried beans",FALSE,,,,refried beans — not fried; name is misleading
+41205017,"Refried beans, from fast food / restaurant",FALSE,,,,refried beans — not fried
+41205040,"Refried beans, from canned, reduced sodium",FALSE,,,,refried beans — not fried
+58150110,"Rice, fried, meatless",FALSE,,,,"fried rice — stir-fried, not deep-fried; exclude per spec"
+58150310,"Rice, fried, NFS",FALSE,,,,"fried rice — stir-fried, not deep-fried; exclude per spec"
+58150320,"Rice, fried, with chicken",FALSE,,,,"fried rice — stir-fried, not deep-fried; exclude per spec"

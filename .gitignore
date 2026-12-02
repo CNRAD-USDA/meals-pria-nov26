@@ -1,0 +1,25 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Generated outputs (rebuild with `python -m ria` and `python -m smcra`)
+outputs/
+
+# Cost-benefit downloads and intermediate data (rebuilt by the pipeline)
+data/cost_benefit/raw/nhanes/
+data/cost_benefit/raw/fped/
+data/cost_benefit/processed/
+
+# R
+.Rhistory
+.RData
+
+# Word lock files
+~$*
+
+# Editor settings and AI-assistant skills (local tooling, not part of the analysis)
+.vscode/
+.github/skills/

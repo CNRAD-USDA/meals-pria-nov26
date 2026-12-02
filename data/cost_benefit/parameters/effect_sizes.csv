@@ -1,0 +1,25 @@
+pathway,exposure,outcome,effect_size,effect_size_lower,effect_size_upper,unit,source,note
+childhood,added_sugars,BMI,0.05,0.02,0.08,kg/m2 per g/d,Wang et al. 2023 (AJCN 118:605) framework; upstream Te Morenga et al. 2013 (BMJ 346:e7492),"Te Morenga 2013 reports a body-weight effect of higher sugar intake, not a per-g/d BMI slope; the per-g/d BMI coefficient used here is the operationalization in the Wang 2023 CRA framework. Applied to total added sugars"
+childhood,sodium,SBP,0.8,0.4,1.3,mmHg per 1000 mg/d,"Leyvraz et al. 2018 (Int J Epidemiol), 18 high-quality studies; via Wang et al. 2023 Table 1",
+childhood,whole_grains,BMI,0,NA,NA,NA,NA,Inconclusive; not modelled
+childhood,whole_fruit,BMI,0,NA,NA,NA,NA,Inconclusive; not modelled (BETA_FRUIT_BMI=0 in smcra/steps/step04_childhood.py). Prior 0.15/Nguyen 2024 entry was a mis-citation — Nguyen 2024 (JAMA Pediatr) concerns 100% JUICE not whole fruit
+adult,added_sugars,CHD,1.05,1.02,1.08,RR per 10 g/d,Wang et al. 2023 (AJCN 118:605) Suppl.,As compiled in the foundational CRA; not re-derived from primary meta-analyses here
+adult,added_sugars,stroke,1.04,1.01,1.07,RR per 10 g/d,Wang et al. 2023 (AJCN 118:605) Suppl.,As compiled in the foundational CRA
+adult,added_sugars,T2_diabetes,1.07,1.03,1.12,RR per 10 g/d,Wang et al. 2023 (AJCN 118:605) Suppl.,As compiled in the foundational CRA
+adult,added_sugars,obesity_cancer,1.03,1.01,1.05,RR per 10 g/d,Wang et al. 2023 (AJCN 118:605) Suppl.,BMI-mediated; as compiled in the foundational CRA
+adult,sodium,CHD,1.04,1.02,1.07,RR per 1000 mg/d,Wang et al. 2023 framework; upstream Mozaffarian 2014 (NEJM 371:624),Exact per-1000mg/d coefficient not independently traced to a specific table in the upstream paper
+adult,sodium,stroke,1.06,1.03,1.1,RR per 1000 mg/d,Wang et al. 2023 framework; upstream Micha 2017 (PLoS ONE 12:e0175149),
+adult,whole_grains,CHD,0.932,0.909,0.955,RR per 30 g/d,Aune et al. 2016 (BMJ 353:i2716),0.81 (0.75-0.87) per 90 g/d rescaled to per 30 g/d (RR^(1/3)); 30 g = one serving of whole-grain food
+adult,whole_grains,stroke,0.958,0.909,1.010,RR per 30 g/d,Aune et al. 2016 (BMJ 353:i2716),0.88 (0.75-1.03) per 90 g/d rescaled to per 30 g/d; non-significant (also non-significant in Bechthold 2019)
+adult,whole_grains,T2_diabetes,0.926,0.894,0.957,RR per 30 g/d,Micha et al. 2017 (PLoS One 12:e0175149) Table 3; meta-analysis Aune 2013,0.88 (0.83-0.93) per 50 g/d rescaled to per 30 g/d (RR^(30/50)); Micha does not define the 50 g serving
+adult,whole_grains,colorectal_ca,0.940,0.921,0.962,RR per 30 g/d,Aune et al. 2011 (BMJ 343:d6617),0.83 (0.78-0.89) per 90 g/d rescaled to per 30 g/d (RR^(1/3))
+adult,whole_fruit,CHD,0.949,0.927,0.970,RR per 100 g/d,Aune et al. 2017 (Int J Epidemiol 46:1029),Fruit-specific 0.90 (0.86-0.94) per 200 g/d log-linearly converted to per 100 g/d (sqrt)
+adult,whole_fruit,stroke,0.906,0.860,0.949,RR per 100 g/d,Aune et al. 2017 (Int J Epidemiol 46:1029),Fruit-specific 0.82 (0.74-0.90) per 200 g/d log-linearly converted to per 100 g/d (sqrt)
+adult,whole_fruit,T2_diabetes,0.991,0.972,1.000,RR per 100 g/d,Li et al. 2014 (Endocrine 48:454; PMID 25074631),Highest-vs-lowest category RR 0.92 (0.86-0.97) approximately linearized to per 100 g/d; not a reported dose-response slope
+adult,fruit_juice,T2_diabetes,1.028,1.004,1.054,RR per 100 g/d,Imamura et al. 2015 (BMJ 351:h3576),"BASE CASE. 1.07 (1.01-1.14) per 248 g serving, adiposity-adjusted, converted to per 100 g (RR^(100/248)). Null (RR = 1) kept as a one-way sensitivity arm"
+adult,fried_food,T2_diabetes,1.076,1.060,1.093,RR per 1 fried serving/week,Gadiraju 2015 (Nutrients 7:8424) / Cahill 2014 (AJCN 100:667),Scenario IV; log-linear fit from categorical RRs (1.39 at 4-6/week); applied via mean-shift PIF
+adult,satfat,CHD,1.028,1.006,1.054,RR per 1% energy from saturated fat,Jakobsen 2009 (AJCN 89:1425),Scenario IV/VI PRIMARY; SFA->PUFA substitution 0.87 per 5%E inverted to per-1%E increase. Single-cohort estimate; see docs/methods.md §10 re: Steen 2026
+adult,yogurt,T2_diabetes,0.910,0.890,0.936,RR per 50 g/d,Gijsbers 2016 (AJCN 103:1111),Scenario V; 0.86 per 80 g/d normalized to per 50 g/d
+adult,processed_meat,colorectal_ca,1.18,1.10,1.28,RR per 50 g/d,Chan 2011 (PLoS One 6:e20456) / IARC-Bouvard 2015,Scenario V; dose-response MA underlying IARC Group 1 classification
+adult,processed_meat,T2_diabetes,1.19,1.11,1.27,RR per 50 g/d,Micha 2010 (Circulation 121:2271),Scenario V; consistent with Schwingshackl 2017
+persistence,childhood_to_adult,all,0.25,0.15,0.35,proportion,Wang et al. 2023 (AJCN); Rosettie et al. 2018 (PLOS ONE 13(7):e0200378); Craigie et al. 2011 (Maturitas),Follows Wang 2023's persistence-factor method but conservative: base 0.25 with Wang's central 0.35 as our optimistic high end; one-way sensitivity 0.15/0.25/0.35

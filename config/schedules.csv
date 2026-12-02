@@ -1,0 +1,61 @@
+schedule,fiscal_year,low,central,high,source
+s5_nslp,2027,0,0,0,Par-fried restriction not yet effective
+s5_nslp,2028,0,0,0,Par-fried restriction not yet effective
+s5_nslp,2029,0.25,0.25,0.25,Effective July 2029 (3 of 12 months of FY 2029)
+s5_nslp,2030,1,1,1,Full implementation
+s5_nslp,2031,1,1,1,Full implementation
+s7_sbp,2027,0,0,0,Not yet effective
+s7_sbp,2028,0.25,0.25,0.25,Effective July 1 2028 (3 of 12 months of FY 2028)
+s7_sbp,2029,1,1,1,Full implementation
+s7_sbp,2030,1,1,1,Full implementation
+s7_sbp,2031,1,1,1,Full implementation
+s7_cacfp,2027,0,0,0,Not yet effective
+s7_cacfp,2028,0,0,0,Effective October 1 2028 (start of FY 2029)
+s7_cacfp,2029,1,1,1,Full implementation
+s7_cacfp,2030,1,1,1,Full implementation
+s7_cacfp,2031,1,1,1,Full implementation
+s7_sfsp,2027,0,0,0,Not yet effective
+s7_sfsp,2028,0,0,0,Effective October 1 2028 (start of FY 2029)
+s7_sfsp,2029,1,1,1,Full implementation
+s7_sfsp,2030,1,1,1,Full implementation
+s7_sfsp,2031,1,1,1,Full implementation
+s8_nslp_sbp,2027,0,0,0,Not yet effective
+s8_nslp_sbp,2028,0.25,0.25,0.25,Effective July 2028 (3 of 12 months of FY 2028)
+s8_nslp_sbp,2029,1,1,1,Full implementation
+s8_nslp_sbp,2030,1,1,1,Full implementation
+s8_nslp_sbp,2031,1,1,1,Full implementation
+s8_cacfp_sfsp,2027,0,0,0,Not yet effective
+s8_cacfp_sfsp,2028,0,0,0,Effective October 2028 (start of FY 2029)
+s8_cacfp_sfsp,2029,1,1,1,Full implementation
+s8_cacfp_sfsp,2030,1,1,1,Full implementation
+s8_cacfp_sfsp,2031,1,1,1,Full implementation
+s11_required_whole_grain_share,2027,0.50,0.50,0.50,Phase 1: 50% of grain items 100% whole grain
+s11_required_whole_grain_share,2028,0.50,0.50,0.50,Phase 1
+s11_required_whole_grain_share,2029,1,1,1,Phase 2: all grain items 100% whole grain
+s11_required_whole_grain_share,2030,1,1,1,Phase 2
+s11_required_whole_grain_share,2031,1,1,1,Phase 2
+labor_nslp_sbp,2027,0.25,0.25,0.25,Cumulative labor effect 25% in FY 2027
+labor_nslp_sbp,2028,0.50,0.50,0.50,Cumulative labor effect 50% in FY 2028
+labor_nslp_sbp,2029,1,1,1,Full labor effect
+labor_nslp_sbp,2030,1,1,1,Full labor effect
+labor_nslp_sbp,2031,1,1,1,Full labor effect
+labor_cacfp,2027,0,0,0,CACFP breakfast requirement not yet effective
+labor_cacfp,2028,0,0,0,CACFP breakfast requirement effective FY 2029
+labor_cacfp,2029,1,1,1,Full implementation
+labor_cacfp,2030,1,1,1,Full implementation
+labor_cacfp,2031,1,1,1,Full implementation
+labor_sfsp,2027,0,0,0,SFSP breakfast requirement not yet effective
+labor_sfsp,2028,0,0,0,SFSP breakfast requirement effective FY 2029
+labor_sfsp,2029,1,1,1,Full implementation
+labor_sfsp,2030,1,1,1,Full implementation
+labor_sfsp,2031,1,1,1,Full implementation
+s11_sbp_required_share,2027,0,0,0,Phase 1 does not change breakfast in this estimate
+s11_sbp_required_share,2028,0,0,0,Phase 1
+s11_sbp_required_share,2029,1,1,1,Phase 2: breakfast grain items 100% whole grain
+s11_sbp_required_share,2030,1,1,1,Phase 2
+s11_sbp_required_share,2031,1,1,1,Phase 2
+s7_nslp,2027,0,0,0,Not yet effective
+s7_nslp,2028,0,0,0,Not yet effective
+s7_nslp,2029,0.25,0.25,0.25,Effective July 1 2029 (3 of 12 months of FY 2029)
+s7_nslp,2030,1,1,1,Full implementation
+s7_nslp,2031,1,1,1,Full implementation

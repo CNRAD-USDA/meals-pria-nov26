@@ -1,0 +1,11 @@
+category,catalog_grain_types,refined_code,refined_food,whole_code,whole_food,grams_per_oz_eq
+Breads and buns,Breads/Buns,51101000,"Bread, white",51300110,"Bread, whole wheat",28
+Breads and buns,Breads/Buns,51154100,"Roll, white, hamburger bun",51320560,"Roll, whole wheat, hamburger bun",28
+Breads and buns,Breads/Buns,51154010,"Roll, white, hot dog bun",51320550,"Roll, whole wheat, hot dog bun",28
+Rolls,Rolls,51153000,"Roll, white, hard",51320500,"Roll, whole wheat",28
+Tortillas and wraps,Tortilla;Wrap/Crust,52215200,"Tortilla, flour",52215260,"Tortilla, whole wheat",28
+Bagels,Bagels,51180010,Bagel,51301750,"Bagel, whole wheat",28
+English muffins,English muffins,51186010,"Muffin, English",51303030,"Muffin, English, whole wheat",28
+Pita,Pita,51109100,"Bread, pita",51301600,"Bread, pita, whole wheat",28
+Crackers,Savory crackers,54338000,"Crackers, wheat",54337010,"Crackers, woven wheat",22
+Pretzels (hard),Pretzels (hard),54408016,"Pretzels, hard, plain, salted",54408070,"Pretzels, hard, multigrain",22

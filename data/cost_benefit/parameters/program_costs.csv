@@ -1,0 +1,6 @@
+year,fiscal_year,cost_low_usd,cost_central_usd,cost_high_usd,dollar_basis,inputs_fingerprint,note
+1,2027,303991174.4795228,450069197.4171538,857191030.7681724,constant 2026-10,f5cd370d1c1c2e32,Written by `python -m ria`; total of all cost categories in outputs/ria cost ledger
+2,2028,451996681.44852847,686963681.7610435,1313844882.849741,constant 2026-10,f5cd370d1c1c2e32,Written by `python -m ria`; total of all cost categories in outputs/ria cost ledger
+3,2029,1070472151.1129209,1699017021.4506273,2955287581.7286987,constant 2026-10,f5cd370d1c1c2e32,Written by `python -m ria`; total of all cost categories in outputs/ria cost ledger
+4,2030,1503492840.1347551,2538695349.187346,3947821477.1343145,constant 2026-10,f5cd370d1c1c2e32,Written by `python -m ria`; total of all cost categories in outputs/ria cost ledger
+5,2031,1497357802.4091592,2525399970.0536833,3928077382.654959,constant 2026-10,f5cd370d1c1c2e32,Written by `python -m ria`; total of all cost categories in outputs/ria cost ledger

@@ -1,0 +1,2 @@
+soc_code,occupation,industry_code,industry,period,hourly_mean_wage,hourly_median_wage,employment,source_url,retrieved
+11-9051,Food Service Managers,611003,"Educational Services, Local Government Owned (NAICS 611000)",2025-05,39.62,37.87,4420,https://data.bls.gov/oes/#/industry/611003/2025,2026-11-25

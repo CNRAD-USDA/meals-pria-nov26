@@ -1,0 +1,41 @@
+grain_type,products,flag_meets_limit,wrapped_flag_meets_limit,wrapped_flag_above_limit,sugars_at_or_below_limit,sugars_between_limit_and_ceiling,sugars_at_or_above_ceiling,sugars_missing,already_whole_grain,whole_grain_reformulation_candidates,oz_eq_products_with_crediting,oz_eq_mean
+Bagels,14,14,7,0,14,0,0,0,0,14,14,2.017857143
+Batter type coating,10,10,2,0,10,0,0,0,1,9,9,1.666666667
+Biscuits,27,27,5,0,27,0,0,0,0,27,27,1.731481481
+Bread Coating,7,7,1,0,7,0,0,0,0,7,7,1.535714286
+Breads/Buns,67,67,15,0,67,0,0,0,2,65,67,1.555970149
+Breakfast cereals (cooked),21,21,7,0,21,0,0,0,0,21,21,1.261904762
+Brownies (plain),1,0,0,1,0,0,1,0,0,1,1,0.5
+Cake (frosted),1,0,0,1,0,0,1,0,0,1,1,0.25
+"Cereal bars, breakfast bars, granola bars (nuts, fruit, chocolate)",31,15,15,15,15,8,8,0,0,23,31,0.8225806452
+"Cereal bars, breakfast bars, granola bars (plain)",18,5,5,12,5,6,7,0,0,12,18,1.055555556
+"Cookies (nuts, raisins, chocolate, fruit)",33,11,5,4,11,15,7,0,0,18,33,0.5757575758
+Cookies (plain including vanilla),9,2,0,1,2,4,3,0,0,5,9,1.083333333
+Corn muffins,14,2,1,9,2,4,8,0,0,10,14,1.660714286
+Cornbread,6,3,0,2,3,0,3,0,0,6,6,1.625
+Croissants,15,15,5,0,15,0,0,0,0,15,15,1.483333333
+Doughnuts (frosted/glazed),16,2,2,14,2,5,9,0,0,11,16,1.125
+Doughnuts (unfrosted),19,16,4,3,16,0,3,0,0,19,19,0.9342105263
+English muffins,6,6,2,0,6,0,0,0,0,6,6,1.666666667
+French Toast,1,0,0,1,0,1,0,0,0,0,1,2
+French toast,22,16,4,2,16,5,1,0,0,17,22,1.193181818
+Muffins (not corn),65,7,5,56,7,12,46,0,0,53,65,1.319230769
+Pancakes,23,20,12,1,20,3,0,0,0,20,23,1.380434783
+"Pie crust (dessert pies, cobbler, fruit turnovers, M/MA pies)",5,4,0,0,4,1,0,0,0,4,5,1.7
+Pita,2,2,1,0,2,0,0,0,0,2,2,1.125
+Pretzels (hard),1,1,1,0,1,0,0,0,0,1,1,0.75
+Pretzels (soft),14,14,2,0,14,0,0,0,0,14,14,1.75
+"RTE Cereal (cold, dry)",70,55,44,14,55,15,0,0,0,55,70,1.246428571
+Rolls,29,29,2,0,29,0,0,0,0,29,29,1.663793103
+Savory crackers,14,14,12,0,13,0,0,1,0,14,14,0.9285714286
+Stuffing (dry),1,1,0,0,1,0,0,0,0,1,1,1.25
+"Sweet crackers (graham crackers, animal crackers)",33,31,31,2,31,2,0,0,0,31,33,1.03030303
+Sweet rolls (frosted),9,3,3,6,3,3,3,0,0,6,9,1.027777778
+Sweet rolls (unfrosted),21,17,7,3,17,0,4,0,0,21,21,1.202380952
+Toaster Pastry (frosted),1,0,0,1,0,0,1,0,0,1,1,2
+Toaster pastry (frosted),7,0,0,7,0,3,4,0,0,4,7,1.285714286
+Toaster pastry (unfrosted),2,2,2,0,2,0,0,0,0,2,2,2
+Tortilla,22,22,4,0,22,0,0,0,1,21,20,1.6
+Tortilla Chips,36,36,30,0,36,0,0,0,0,36,36,1.041666667
+Waffles,22,20,13,0,20,2,0,0,0,20,22,1.659090909
+Wrap/Crust,15,15,0,0,15,0,0,0,0,15,15,1.983333333

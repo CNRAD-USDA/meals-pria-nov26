@@ -1,0 +1,26 @@
+set,pathway,outcome,rr,lower,upper,unit,source
+base,as,CHD,1.0596,1.0387,1.0825,per 10 g/d added sugars,"Wang et al. 2023 (Am J Clin Nutr 118:605) Supplementary Table S5; age-specific values collapsed to one adult RR with GBD 2023 US DALY weights for ages 25+: sugar from sugar-sweetened beverages, CHD 1.004-1.010 per g/d by age; applied per 10 g/d to all added sugars (direct effect only)"
+base,as,stroke,1.0357,1,1.0663,per 10 g/d added sugars,Wang et al. 2023 (Am J Clin Nutr 118:605) Supplementary Table S5; age-specific values collapsed to one adult RR with GBD 2023 US DALY weights for ages 25+: ischemic stroke 1.003-1.006 per g/d by age (lower bounds 1.000); applied to all stroke
+base,as,T2_diabetes,1.0777,1.0568,1.1048,per 10 g/d added sugars,Wang et al. 2023 (Am J Clin Nutr 118:605) Supplementary Table S5; age-specific values collapsed to one adult RR with GBD 2023 US DALY weights for ages 25+: diabetes 1.005-1.013 per g/d by age
+base,as,obesity_cancer,1.0031,1.0012,1.0059,per 10 g/d added sugars (BMI-mediated),"Wang et al. 2023 Supplementary Table S5, BMI-mediated: added sugars raise BMI 0.005 kg/m2 per g/d (normal weight) and 0.0115 (overweight), weighted by the NHANES 2015-2023 share of adults 25+ with BMI >= 25 (74.2%) = 0.098 kg/m2 per 10 g/d; times site RRs per 5 kg/m2 (esophagus 1.48, stomach cardia 1.23, pancreas 1.10, breast 1.12, uterus 1.54, ovary 1.06, advanced prostate 1.08, kidney 1.30) weighted by GBD 2023 DALYs"
+base,sodium,stroke,1.0511,1.0169,1.0811,per 1000 mg/d sodium,"Wang et al. 2023 Supplementary Table S5 (from Miller et al. 2022, JAMA Netw Open), stroke 1.04-1.09 per 1,000 mg/d by age, collapsed with GBD 2023 US stroke DALY weights for ages 25+"
+base,wg,CHD,0.9322,0.9086,0.9546,per 30 g/d whole grains,"Aune 2016 (BMJ 353:i2716), 0.81 (0.75-0.87) per 90 g/d"
+base,wg,stroke,0.9583,0.9086,1.0099,per 30 g/d whole grains,"Aune 2016 (BMJ 353:i2716), 0.88 (0.75-1.03) per 90 g/d; non-significant"
+base,wg,T2_diabetes,0.9262,0.8942,0.9574,per 30 g/d whole grains,"Micha 2017 (PLoS One e0175149) Table 3, 0.88 (0.83-0.93) per 50 g/d (Aune 2013)"
+base,wg,colorectal_ca,0.9398,0.9205,0.9619,per 30 g/d whole grains,"Aune 2011 (BMJ 343:d6617), 0.83 (0.78-0.89) per 90 g/d"
+base,fruit,CHD,0.949,0.927,0.97,per 100 g/d whole fruit,Aune et al. 2017 (Int J Epidemiol): fruit 0.90 per 200 g/d; per 100 g/d = square root
+base,fruit,stroke,0.906,0.86,0.949,per 100 g/d whole fruit,Aune et al. 2017 (Int J Epidemiol): fruit 0.82 per 200 g/d; per 100 g/d = square root
+base,fruit,T2_diabetes,0.9338,0.8864,0.9906,per 100 g/d whole fruit,"Li et al. 2014 (BMJ Open): 0.93 (0.88-0.99) per 1 serving/day of fruit, a serving standardised to 106 g; rescaled to per 100 g/d as RR^(100/106)"
+base,juice,T2_diabetes,1.028,1.004,1.054,per 100 g/d 100% juice,"Imamura et al. 2015 (BMJ 351:h3576): 100% fruit juice 1.07 (1.01-1.14) per serving/day, multivariable and adiposity-adjusted (authors rate the evidence low quality); rescaled per 100 g with a 248 g serving"
+base,satfat,CHD,1.028,1.006,1.054,per 1% energy from saturated fat,"Jakobsen et al. 2009 (Am J Clin Nutr 89:1425): replacing 5% of energy from saturated fat with polyunsaturated fat, coronary events HR 0.87 (0.77-0.97); inverted and rescaled to per 1% of energy. The substitution is SFA -> PUFA"
+base,fried,T2_diabetes,1.076,1.06,1.093,per fried serving/week,"Cahill et al. 2014 (Am J Clin Nutr 100:667), Table 2 Model 2: fried food 4-6 vs <1 times/week, T2D 1.39 (1.30-1.49); linearised over a 4.5 servings/week contrast. A total effect: adjusting further for BMI, hypertension and hypercholesterolemia (mediators) gives 1.13 (1.07-1.20). See also Gadiraju et al. 2015 (review)"
+base,yogurt,T2_diabetes,0.91,0.89,0.936,per 50 g/d yogurt,"Gijsbers et al. 2016 (Am J Clin Nutr): nonlinear dose-response, yogurt at 80 g/d vs 0 g/d RR 0.86 (0.83-0.90); rescaled log-linearly to per 50 g/d"
+base,pm,colorectal_ca,1.18,1.1,1.28,per 50 g/d processed meat,Chan et al. 2011 (PLoS One): processed meat 1.18 (1.10-1.28) per 50 g/d; IARC (Bouvard 2015)
+base,pm,T2_diabetes,1.19,1.11,1.27,per 50 g/d processed meat,Micha et al. 2010 (Circulation): processed meat 1.19 (1.11-1.27) per 50 g/d
+wg_conservative,wg,CHD,0.9546,0.9322,0.9546,per 30 g/d whole grains,least-protective CI end
+wg_conservative,wg,stroke,1.0,1.0,1.0,per 30 g/d whole grains,null
+wg_conservative,wg,T2_diabetes,0.9574,0.9262,0.9574,per 30 g/d whole grains,least-protective CI end
+wg_conservative,wg,colorectal_ca,0.9619,0.9398,0.9619,per 30 g/d whole grains,least-protective CI end
+juice_null,juice,T2_diabetes,1.0,1.0,1.0,per 100 g/d 100% juice,null
+childhood,added_sugars,BMI,0.05,0.02,0.08,kg/m2 per g/d added sugars,"Wang et al. 2023 Table 1: added sugar and childhood BMI 0.05 (0.02-0.08) kg/m2 per g/d, from meta-analyses of randomized trials of sugar-sweetened beverages and body weight; reported, not monetised"
+childhood,sodium,SBP,0.8,0.4,1.3,mmHg per 1000 mg/d sodium,"Leyvraz et al. 2018 (Int J Epidemiol 47:1796), via Wang et al. 2023 Table 1: SBP +0.8 (0.4-1.3) mmHg per 1 g/d sodium, meta-analysis of 18 studies with high-quality intake and blood-pressure measurement; reported, not monetised"

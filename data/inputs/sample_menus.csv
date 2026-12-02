@@ -1,0 +1,46 @@
+program,day,component,current_item,current_flags,proposed_item,proposed_flags,provisions,change
+NSLP,Monday,Entrée,Breaded chicken nuggets (par-fried),fried;mma,"Grilled non-breaded chicken strips, fat-free mayonnaise dip",mma,5,"Grilled, non-breaded chicken in place of par-fried nuggets (the Section 5 cost substitution)"
+NSLP,Monday,Grain,White dinner roll,grain_refined,100% whole-grain dinner roll,grain_100wg,11,100% whole-grain roll
+NSLP,Monday,Vegetable,Steamed green beans,,Steamed green beans,,,
+NSLP,Monday,Fruit,Fresh apple slices,,Fresh apple slices,,,
+NSLP,Monday,Milk,Low-fat chocolate milk,flavored_milk,Low-fat chocolate milk,flavored_milk,,
+NSLP,Tuesday,Entrée,Beef and bean burrito,mma,Beef and bean burrito,mma,,
+NSLP,Tuesday,Grain,Flour tortilla (refined),grain_refined,100% whole-grain tortilla,grain_100wg,11,100% whole-grain tortilla
+NSLP,Tuesday,Vegetable,Seasoned corn,,Seasoned corn,,,
+NSLP,Tuesday,Fruit,100% orange juice (1/2 cup),juice,Fresh orange wedges,,8,Whole fruit in place of juice
+NSLP,Tuesday,Milk,Fat-free milk,,Fat-free milk,,,
+NSLP,Wednesday,Entrée,Cheese pizza,mma,Cheese pizza,mma,,
+NSLP,Wednesday,Grain,Pizza crust (whole-grain rich),grain_wgr,100% whole-grain pizza crust,grain_100wg,11,100% whole-grain crust
+NSLP,Wednesday,Vegetable,Garden salad,,Garden salad,,,
+NSLP,Wednesday,Fruit,Peaches canned in light syrup,,Peaches canned in juice,,2,Lower-sugar fruit toward the weekly added-sugars limit
+NSLP,Wednesday,Milk,Low-fat chocolate milk,flavored_milk,Low-fat chocolate milk,flavored_milk,,
+NSLP,Thursday,Entrée,Breaded fish fillet (par-fried),fried;mma,Oven-baked herb-crusted fish fillet,mma,5,Oven-baked fish in place of par-fried
+NSLP,Thursday,Grain,White hamburger bun,grain_refined,100% whole-grain hamburger bun,grain_100wg,11,100% whole-grain bun
+NSLP,Thursday,Vegetable,Coleslaw,,Coleslaw,,,
+NSLP,Thursday,Fruit,Fresh orange wedges,,Fresh orange wedges,,,
+NSLP,Thursday,Milk,Fat-free milk,,Fat-free milk,,,
+NSLP,Friday,Entrée,Cheeseburger,mma,Cheeseburger,mma,,
+NSLP,Friday,Grain,Hamburger bun (whole-grain rich),grain_wgr,100% whole-grain hamburger bun,grain_100wg,11,100% whole-grain bun
+NSLP,Friday,Vegetable,Tater tots (par-fried),fried,Oven-roasted potato wedges (from fresh),,5,Oven-roasted potatoes in place of par-fried
+NSLP,Friday,Fruit,Canned pears in juice,,Canned pears in juice,,,
+NSLP,Friday,Milk,Low-fat chocolate milk,flavored_milk,Low-fat chocolate milk,flavored_milk,,
+SBP,Monday,Grain,Pancakes (refined) with syrup,grain_refined;grain_sugar_over_10,100% whole-grain pancakes with fruit topping,grain_100wg,1;11,100% whole-grain pancakes at or below 10 g added sugars; fruit in place of syrup
+SBP,Monday,Meat/meat alternate,None offered,,Turkey sausage patty,mma,7,Meat/meat alternate added
+SBP,Monday,Fruit,100% apple juice (1/2 cup),juice,Fresh berries,,8,Whole fruit in place of juice
+SBP,Monday,Milk,Low-fat chocolate milk,flavored_milk,Low-fat chocolate milk,flavored_milk,,
+SBP,Tuesday,Grain,Whole-grain cereal (6 g added sugars per dry ounce or less),grain_wgr,Whole-grain cereal (6 g added sugars per dry ounce or less),grain_wgr,,
+SBP,Tuesday,Meat/meat alternate,Low-fat yogurt (12 g added sugars per 6 oz or less),mma,Low-fat yogurt (12 g added sugars per 6 oz or less),mma,,
+SBP,Tuesday,Fruit,Banana,,Banana,,,
+SBP,Tuesday,Milk,Fat-free milk,,Fat-free milk,,,
+SBP,Wednesday,Grain,Blueberry muffin (refined; 14 g added sugars),grain_refined;grain_sugar_over_10,100% whole-grain blueberry muffin (10 g added sugars or less),grain_100wg,1;11,Reformulated 100% whole-grain muffin at or below 10 g added sugars
+SBP,Wednesday,Meat/meat alternate,None offered,,Hard-boiled egg,mma,7,Meat/meat alternate added
+SBP,Wednesday,Fruit,100% orange juice (1/2 cup),juice,Fresh apple slices,,8,Whole fruit in place of juice
+SBP,Wednesday,Milk,Fat-free milk,,Fat-free milk,,,
+SBP,Thursday,Grain,Flour tortilla (whole-grain rich),grain_wgr,100% whole-grain tortilla,grain_100wg,11,100% whole-grain tortilla
+SBP,Thursday,Meat/meat alternate,Scrambled egg and cheese (breakfast burrito),mma,Scrambled egg and cheese (breakfast burrito),mma,,
+SBP,Thursday,Fruit,Fresh orange wedges,,Fresh orange wedges,,,
+SBP,Thursday,Milk,Low-fat chocolate milk,flavored_milk,Low-fat chocolate milk,flavored_milk,,
+SBP,Friday,Grain,Frosted cinnamon roll (refined; 18 g added sugars),grain_refined;grain_sugar_over_10,100% whole-grain English muffin,grain_100wg,1;7;11,"Breakfast sandwich in place of the cinnamon roll (the Section 7 cost substitution); grain at or below 10 g added sugars, 100% whole grain"
+SBP,Friday,Meat/meat alternate,None offered,,Egg and cheese (breakfast sandwich),mma,7,Meat/meat alternate added
+SBP,Friday,Fruit,Banana,,Banana,,,
+SBP,Friday,Milk,Fat-free milk,,Fat-free milk,,,

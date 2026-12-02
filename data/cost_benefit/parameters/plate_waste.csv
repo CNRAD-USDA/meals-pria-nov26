@@ -1,0 +1,8 @@
+food_category,waste_fraction,source,note
+milk,0.289,"SNMCS SY2014-15, Vol. 4, Table 5.1","NSLP lunch, ""Milk,"" All Schools (28.9% of milk selected was wasted)"
+grain,0.229,"SNMCS SY2014-15, Vol. 4, Table 5.1","NSLP lunch, ""Separate Grains/Breads,"" All Schools (22.9%); not the highest-waste category measured -- milk (28.9%) and vegetables (30.9%) are both higher"
+yogurt,0.237,"SNMCS SY2014-15, Vol. 4, Table 5.2","No NSLP-lunch figure is reported (yogurt fell below Table 5.1's 5%-of-trays reporting threshold at lunch); uses the SBP breakfast ""Yogurt,"" All Schools figure (23.7%) as the best available measured estimate"
+juice,0.232,"SNMCS SY2014-15, Vol. 4, Table 5.1","NSLP lunch, ""100% Juice,"" All Schools (23.2%); not low waste relative to whole fruit -- comparable to fresh/canned fruit (21.7-27.3%)"
+competitive,0.20,SNMCS SY2014-15,"Assumed; SNMCS plate waste observations explicitly excluded a la carte/competitive-food-only trays, so no measured competitive-food waste rate exists (Vol. 4 Ch. 5, Sec. A)"
+fruit,0.245,"SNMCS SY2014-15, Vol. 4, Table 5.1","NSLP lunch, tray-share-weighted average of ""Fresh fruit"" (27.3% wasted, 36.5% of trays) and ""Canned fruit"" (21.7% wasted, 35.2% of trays), since Table 5.1 reports fruit and juice jointly (25.5% combined) but not a fruit-only figure"
+other,0.197,"SNMCS SY2014-15, Vol. 4, Table 5.1","NSLP lunch, ""Desserts/Other Menu Items,"" All Schools (19.7%)"

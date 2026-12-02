@@ -1,0 +1,29 @@
+grain_type_prefix,reformulation_categories,order
+crackers,Crackers,1
+cookies,Cookies/cones,2
+doughnuts,Cakes/doughnuts/sweet rolls - fresh;Cakes/doughnuts/sweet rolls - frozen,3
+sweet rolls,Cakes/doughnuts/sweet rolls - fresh;Cakes/doughnuts/sweet rolls - frozen,4
+toaster pastry,Breakfast bars/pastries/powders,5
+cereal bars,Breakfast bars/pastries/powders,6
+breakfast cereals,Cereal - hot;Cereal - ready to eat,7
+rte cereal,Cereal - ready to eat,8
+english muffins,Bagels/biscuits/buns/muffins/rolls - fresh,9
+muffins,Bagels/biscuits/buns/muffins/rolls - fresh;Baked goods - remaining - fresh,10
+french toast,Waffle/pancake/French toast - frozen,11
+pretzels,Crackers;Cookies/cones,12
+bagels,Bagels/biscuits/buns/muffins/rolls - fresh;Bagels/biscuits/buns/muffins/rolls - frozen,13
+biscuits,Bagels/biscuits/buns/muffins/rolls - fresh;Baked goods - remaining - fresh,14
+breads/buns,Bread - fresh;Bread - frozen,15
+rolls,Bagels/biscuits/buns/muffins/rolls - fresh;Baked goods - remaining - fresh;Bread - fresh,16
+tortilla chips,Crackers;Hors d’oeuvres/snacks - frozen,17
+tortilla,Mexican shells/tortillas,18
+pancakes,Waffle/pancake/French toast - frozen,19
+waffles,Waffle/pancake/French toast - frozen,20
+croissants,Cakes/doughnuts/sweet rolls - fresh;Baked goods - remaining - fresh,21
+brownies,Cakes/doughnuts/sweet rolls - fresh;Cakes/doughnuts/sweet rolls - frozen,22
+cake,Cakes/doughnuts/sweet rolls - fresh;Cakes/doughnuts/sweet rolls - frozen,23
+pita,Mexican shells/tortillas;Bread - fresh,24
+wrap/crust,Mexican shells/tortillas,25
+pie crust,Baked goods - remaining - fresh;Baked goods - remaining - frozen,26
+bread coating,Breading products,27
+*,Baked goods - remaining - fresh,999

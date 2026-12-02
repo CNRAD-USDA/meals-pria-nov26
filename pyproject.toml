@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "school-meals-ria"
+version = "2.0.0"
+description = "Regulatory impact (Circular A-4) cost model and cost-benefit model for the 2025-2030 DGA child nutrition proposed rule"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "python-docx>=1.1",
+    "pyarrow>=15",      # cost-benefit intermediate files
+    "matplotlib>=3.8",  # cost-benefit figures
+    "xlsxwriter>=3.1",
+    "xlrd>=2.0",        # FPED .xls files
+    "requests>=2.31",
+    "lxml>=5.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ria = "ria.__main__:main"
+smcra = "smcra.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+smcra = ["R/*.R"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra -q"
+filterwarnings = ["ignore::UserWarning:openpyxl"]
