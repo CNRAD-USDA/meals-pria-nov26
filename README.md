@@ -99,4 +99,4 @@ docs/                   setup guide, model methods, user guide and data dictiona
 
 ## Generative LLM Disclosure
 
-Large language models were used to assist with some coding and documentation tasks. Models used include GPT-5.6 Terra, GPT-6 Luna, and GPT-6.1 Sol. Custom-made verification and fact-checking skills were used to red-team and verify all numbers and assumptions used in the modeling.
+Agentic large language models were used to assist with some coding and documentation tasks. Models used include GPT-5.6 Terra, GPT-6 Luna, and GPT-6.1 Sol through GitHub Copilot and the USAi platform. Along with human error checking, custom-made verification and fact-checking skills were used to red-team and verify all numbers and assumptions used in the modeling.
